@@ -1,0 +1,186 @@
+{
+  "epsilon_min": null,
+  "snr_db": null,
+  "success": false,
+  "flip_rate": 0.0,
+  "snr_constraint_db": 40.0,
+  "max_allowed_eps": 0.00062663234770298,
+  "attack_direction": "hindi->english (standard)",
+  "search_log": [
+    {
+      "step": 0,
+      "epsilon": 0.00031831617385149003,
+      "snr_db": 45.88308113360304,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 1,
+      "epsilon": 0.00047247426077723506,
+      "snr_db": 42.45269393497733,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 2,
+      "epsilon": 0.0005495533042401075,
+      "snr_db": 41.140060107500524,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 3,
+      "epsilon": 0.0005880928259715438,
+      "snr_db": 40.55133834559435,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 4,
+      "epsilon": 0.0006073625868372619,
+      "snr_db": 40.271295635439856,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 5,
+      "epsilon": 0.000616997467270121,
+      "snr_db": 40.1345886112022,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 6,
+      "epsilon": 0.0006218149074865506,
+      "snr_db": 40.067032356082,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 7,
+      "epsilon": 0.0006242236275947654,
+      "snr_db": 40.03345086254417,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 8,
+      "epsilon": 0.0006254279876488726,
+      "snr_db": 40.016711077336794,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 9,
+      "epsilon": 0.0006260301676759264,
+      "snr_db": 40.00835303575619,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 10,
+      "epsilon": 0.0006263312576894533,
+      "snr_db": 40.004173116882,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 11,
+      "epsilon": 0.0006264818026962167,
+      "snr_db": 40.002088439080374,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 12,
+      "epsilon": 0.0006265570751995983,
+      "snr_db": 40.00104254503427,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 13,
+      "epsilon": 0.0006265947114512892,
+      "snr_db": 40.00051969245048,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 14,
+      "epsilon": 0.0006266135295771346,
+      "snr_db": 40.00026221933092,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 15,
+      "epsilon": 0.0006266229386400572,
+      "snr_db": 40.00013144517923,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 16,
+      "epsilon": 0.0006266276431715187,
+      "snr_db": 40.000066373931546,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 17,
+      "epsilon": 0.0006266299954372494,
+      "snr_db": 40.000031795404354,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 18,
+      "epsilon": 0.0006266311715701148,
+      "snr_db": 40.000016077983005,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 19,
+      "epsilon": 0.0006266317596365473,
+      "snr_db": 40.0000066475575,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 20,
+      "epsilon": 0.0006266320536697637,
+      "snr_db": 40.00000256104614,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 21,
+      "epsilon": 0.0006266322006863718,
+      "snr_db": 40.000001618005605,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 22,
+      "epsilon": 0.0006266322741946759,
+      "snr_db": 40.000001618005605,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 23,
+      "epsilon": 0.0006266323109488279,
+      "snr_db": 40.00000098931203,
+      "flip_rate": 0.0,
+      "success": false
+    },
+    {
+      "step": 24,
+      "epsilon": 0.000626632329325904,
+      "snr_db": 40.00000098931203,
+      "flip_rate": 0.0,
+      "success": false
+    }
+  ]
+}

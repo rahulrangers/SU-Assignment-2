@@ -1,0 +1,58 @@
+# ─── Core ─────────────────────────────────────────────────────────────────────
+torch>=2.1.0
+torchaudio>=2.1.0
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# ─── ASR / STT ────────────────────────────────────────────────────────────────
+transformers>=4.40.0        # Whisper, IndicTrans2, Meta MMS
+accelerate>=0.26.0          # fast model loading
+sentencepiece>=0.1.99       # tokeniser for multilingual models
+
+# ─── Speech processing ────────────────────────────────────────────────────────
+librosa>=0.10.0             # CQT, audio analysis
+soundfile>=0.12.0           # audio I/O backend
+praat-parselmouth>=0.4.3    # F0 extraction (optional, Praat wrapper)
+crepe>=0.0.13               # Neural F0 extraction (optional)
+fastdtw>=0.3.4              # DTW (used as fallback)
+
+# ─── G2P / Phonetics ──────────────────────────────────────────────────────────
+phonemizer>=3.2.1           # English G2P via espeak-ng
+epitran>=1.24               # Hindi & English G2P
+indic-transliteration>=2.3  # Devanagari <-> Roman
+
+# ─── Speaker embeddings ───────────────────────────────────────────────────────
+resemblyzer>=0.1.3          # d-vector (GE2E)
+speechbrain>=1.0.0          # ECAPA-TDNN x-vector (optional)
+
+# ─── TTS ──────────────────────────────────────────────────────────────────────
+TTS>=0.22.0                 # Coqui TTS (YourTTS / VITS)
+# facebook/mms-tts-mai loaded via transformers (no extra install needed)
+
+# ─── Denoising ────────────────────────────────────────────────────────────────
+deepfilternet>=0.5.6        # Neural noise suppression (optional)
+
+# ─── IndicTrans2 (AI4Bharat) ──────────────────────────────────────────────────
+# Install manually:
+#   pip install git+https://github.com/AI4Bharat/IndicTransToolkit.git
+# Or via HuggingFace:
+#   from transformers import AutoModelForSeq2SeqLM
+
+# ─── Visualisation ────────────────────────────────────────────────────────────
+matplotlib>=3.7.0           # prosody plots, spectrum analysis
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+tqdm>=4.66.0
+requests>=2.31.0
+
+# ─── Installation notes ───────────────────────────────────────────────────────
+# espeak-ng (system package) is required by phonemizer:
+#   Ubuntu/Debian:  sudo apt-get install espeak-ng
+#   Windows:        download installer from https://github.com/espeak-ng/espeak-ng/releases
+#
+# PyTorch with CUDA (recommended):
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+#
+# Quick install (CPU-only):
+#   pip install -r requirements.txt
